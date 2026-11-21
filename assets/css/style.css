@@ -358,3 +358,20 @@ h1 em, h2 em, h3 em, .statement em { font-family: var(--serif); font-style: ital
 code { font-family: var(--mono); font-size: 0.9em; background: var(--limit); padding: 0.1em 0.4em; border-radius: 4px; }
 .dark code { background: var(--card-dark); color: var(--paper); }
 @media (max-width: 700px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Certificações */
+.certs { list-style: none; margin: 3rem 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); }
+.certs li { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; }
+.certs img, .certs .nobadge { height: 8rem; width: auto; max-width: 100%; margin-bottom: 0.75rem; object-fit: contain; }
+.certs .nobadge { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; border: 1px solid var(--soft); border-radius: 12px; color: var(--soft); font-size: var(--t-note); }
+.certs .when { font-family: var(--mono); font-size: 0.8125rem; letter-spacing: 0.02em; color: var(--soft); }
+.certs strong { font-weight: 600; }
+@media (max-width: 900px) { .certs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .certs { grid-template-columns: minmax(0, 1fr); } }
+
+/* Palco sem imagem */
+.stage figure.note { display: flex; align-items: center; justify-content: center; }
+.stage figure.note p { margin: 0; font-family: var(--serif, inherit); font-style: italic; font-size: clamp(2.5rem, 7vw, 5rem); color: var(--mist); }
+
+/* Descrição da faixa */
+.band-desc { display: block; margin-top: 0.5rem; max-width: 60ch; }

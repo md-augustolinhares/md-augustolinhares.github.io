@@ -71,13 +71,14 @@
         <div>
           <h2 id="sobre-t" class="rise">Quem <em>é</em>?</h2>
           <p class="answer soft rise">Sobre mim</p>
-          <p class="lead rise">Médico (CRM-SP) com foco em produto e dados em saúde digital. Meu diferencial: conheço a rotina clínica por dentro e sei traduzir essa rotina em requisitos de produto, dados e uso seguro de IA.</p>
+          <p class="lead rise">Sou médico, formado em 2025, e escolhi construir a carreira na interseção entre medicina e IA, com foco em produto e dados em saúde digital. Meu diferencial é conhecer a rotina clínica por dentro: entendo a necessidade de quem usa e sei traduzi-la em requisitos de produto, dados e uso seguro de IA.</p>
         </div>
         <div class="rise">
           <h3>Jornada</h3>
-          <p>Minha jornada começou na prática clínica. Problemas reais da rotina médica me levaram a estudar IA e dados em saúde e a transformar esses problemas em ferramentas. Hoje quero ser a ponte entre a medicina e a tecnologia.</p>
+          <p>Minha jornada começou na prática clínica e na minha paixão por tecnologia e inovação. Os problemas reais que observo na rotina médica me levaram a estudar IA e dados em saúde a fundo e a transformá-los em ferramentas, com uso ético e responsável. Meu objetivo de carreira é ser a ponte entre a medicina e a tecnologia.</p>
           <h3>O que faço</h3>
-          <p>Atuo como médico plantonista desde março de 2026. Em paralelo, desenvolvo projetos independentes de IA aplicada à saúde, com código público. Cada projeto documenta o problema, as decisões e os limites. Construo com programação assistida por IA; a definição do problema, a escolha da métrica e as decisões são minhas.</p>
+          <p>Atuo como médico plantonista desde março de 2026. Em paralelo, desenvolvo projetos independentes de IA aplicada à saúde, a partir de dores reais, vistas por quem vive a rotina. Os projetos principais têm código público, e cada um documenta o problema, as decisões e os limites.</p>
+          <p>Não sou desenvolvedor. Construo protótipos com programação assistida por IA. A definição do problema, a escolha da métrica, a orquestração da IA e as decisões sensíveis são minhas.</p>
           <p>Eventualmente, também faço consultoria em tecnologia para médicos e serviços de saúde, com foco no uso seguro de IA na rotina médica.</p>
           <h3>O que estudo agora</h3>
           <p>Pós-graduação em Inteligência Artificial e Ciência de Dados em Saúde no Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês (mai/2026 – abr/2027). Os temas incluem modelagem e análise de dados clínicos, machine learning aplicado à saúde, governança e privacidade de dados em saúde (LGPD) e uso de IA em processos de decisão clínica e institucional.</p>
@@ -100,17 +101,13 @@
           <p class="lead rise">Quero participar das decisões sobre como a IA entra na medicina. Defendo o uso responsável em três princípios.</p>
         </div>
         <ol class="principles">
-          <li class="rise"><strong>Validar antes de confiar.</strong><p>No MedGemma, um erro baixo na validação não bastou: testei o modelo em imagens de fora do treino antes de confiar no número.</p></li>
-          <li class="rise" style="--i:1"><strong>Declarar os limites.</strong><p>Cada projeto diz o que não faz. O MedGemma não tem validação clínica. O Assistente de Prescrição não sugere doses nem condutas.</p></li>
-          <li class="rise" style="--i:2"><strong>Proteger os dados do paciente.</strong><p>Nenhum projeto meu publica dado identificável de paciente.</p></li>
+          <li class="rise"><strong>Validar antes de confiar.</strong><p>IA na saúde pode trazer impacto enorme, para o bem e para o mal. O que separa os dois é testar e validar antes de entregar uma tarefa importante a ela. A equipe precisa poder confiar no que usa.</p></li>
+          <li class="rise" style="--i:1"><strong>Declarar os limites.</strong><p>Todo projeto de IA em saúde deve dizer o que não faz. Guardrails importam, e saber escolher e entender os limites principais de um projeto é um diferencial.</p></li>
+          <li class="rise" style="--i:2"><strong>Proteger os dados do paciente.</strong><p>Além da conformidade com a LGPD, proteger o dado respeita a relação entre produto e usuário e dá segurança e confiabilidade. Para mim, é inegociável.</p></li>
         </ol>
       </div>
     </section>
 
-    <figure class="band">
-      <img src="assets/img/medgemma-mascaras.webp" width="840" height="620" alt="Radiografias de tórax de um dataset público com a máscara do pulmão em vermelho e a proporção pulmão/tórax de cada uma." loading="lazy">
-      <figcaption>O gabarito do MedGemma: máscaras de segmentação do dataset público Montgomery + Shenzhen (CC BY 4.0). O modelo foi validado contra elas, não contra leitura clínica.</figcaption>
-    </figure>
 
     <section class="split" id="casos" aria-labelledby="casos-t">
       <div class="stage">
@@ -130,10 +127,18 @@
           <img class="contain" src="assets/img/cfm-painel.webp" width="1400" height="684" alt="Cartão de métricas do projeto CFM Normas: 3.856 normas, 3.378 vigentes e 166 na trilha de IA, proteção de dados e telemedicina." loading="lazy">
           <figcaption>Cartão de métricas do CFM Normas, dados de 04/11/2026. Não é um painel do CFM.</figcaption>
         </figure>
+        <figure data-stage="conform" aria-hidden="true">
+          <img class="contain" src="assets/img/conform-laudo.webp" width="1200" height="630" alt="Imagem de divulgação do Conform.ai: laudo em semáforo com violação crítica, a norma citada e a frase encontrada na página." loading="lazy">
+          <figcaption>Exemplo de laudo da página pública do Conform.ai. O caso do exemplo é sintético.</figcaption>
+        </figure>
+        <figure data-stage="jorniva" aria-hidden="true">
+          <img class="contain" src="assets/img/jorniva-demo.webp" width="1400" height="690" alt="Tela de abertura da demonstração do Jorniva, ainda com o nome provisório Painel do Paciente." loading="lazy">
+          <figcaption>Abertura da demonstração publicada, com dados fictícios. Ela ainda mostra o nome provisório, Painel do Paciente.</figcaption>
+        </figure>
       </div>
       <div class="side">
         <h2 id="casos-t" class="rise">O que já <em>construiu</em>?</h2>
-        <p class="answer soft rise">Projetos. Três casos, cada um com o problema, as decisões e os limites.</p>
+        <p class="answer soft rise">Uma coletânea dos meus principais projetos e o racional por trás de cada decisão e desenho.</p>
 
         <article class="case rise" data-stage="app" aria-labelledby="c1">
           <h3 id="c1">MedGemma Lung LoRA</h3>
@@ -198,6 +203,34 @@
           <p class="limits"><strong>Limites.</strong> Fonte de consulta, não assessoria jurídica, sem vínculo com o CFM. "Concluído" vale para resoluções, pareceres e recomendações; os despachos jurídicos não entraram. Status de vigência em 04/11/2026.</p>
           <p class="case-links"><a href="casos/cfm-normas/">Ler o caso completo</a><a href="https://github.com/md-augustolinhares/cfm-normas" target="_blank" rel="noopener noreferrer">Repositório no GitHub<span class="sr-only"> (abre em nova aba)</span></a></p>
         </article>
+
+        <article class="case rise" data-stage="conform" aria-labelledby="c4">
+          <h3 id="c4">Conform.ai</h3>
+          <p class="kind">Produto em saúde digital · gestão de projeto · hackathon · em andamento</p>
+          <p>Projeto de hackathon, em andamento. É uma plataforma de auditoria regulatória com IA para saúde digital, que cruza o que um produto faz com normas do CFM, da ANVISA e da ANS e com a LGPD. A ideia nasceu do CFM Normas, a base de normas em Markdown que eu já mantinha. Sou Project Manager e Product Owner de um time de quatro, com três médicos e um engenheiro de software. Coordeno o projeto com foco em produto.</p>
+          <figure class="m-fig"><img src="assets/img/conform-laudo.webp" width="1200" height="630" alt="Imagem de divulgação do Conform.ai: laudo em semáforo com violação crítica, a norma citada e a frase encontrada na página." loading="lazy"><figcaption>Exemplo de laudo da página pública do Conform.ai. O caso do exemplo é sintético.</figcaption></figure>
+          <dl class="meta">
+            <div><dt>Papel</dt><dd>Project Manager e Product Owner, em um time de quatro. Coordenação geral com foco em produto</dd></div>
+            <div><dt>Ferramentas</dt><dd>Gestão de projeto e de produto: backlog, priorização e histórias de usuário</dd></div>
+            <div><dt>Competência</dt><dd>Traduzir risco regulatório em requisitos de produto e conduzir um time pequeno até a entrega</dd></div>
+          </dl>
+          <p class="limits"><strong>Limites.</strong> Em andamento, sem resultado final. Sem validação clínica. Ferramenta de apoio, não é assessoria jurídica, e sem vínculo com o CFM, a ANVISA ou a ANS.</p>
+          <p class="case-links"><a href="casos/conform-ai/">Ler o caso completo</a><a href="https://conform-ai-health.github.io/" target="_blank" rel="noopener noreferrer">Página do projeto<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </article>
+
+        <article class="case rise" data-stage="jorniva" aria-labelledby="c5">
+          <h3 id="c5">Jorniva</h3>
+          <p class="kind">Produto em saúde · projeto em grupo · formação · em andamento</p>
+          <p>Projeto em grupo da Formação Médicos Híbridos, feito por três médicos. Desenhamos um produto de jornada do paciente: não uma ferramenta simples, mas um serviço e uma experiência que podem ser personalizados para cada necessidade, para o paciente sentir cuidado mesmo fora da clínica. O grupo encontrou uma dor grande e percebeu que abraçar o problema inteiro travaria a execução. Reduzimos o escopo para um painel que não substitui o prontuário, voltado a clínicas pequenas de procedimento ambulatorial. O resultado até agora é uma demonstração navegável com dados fictícios, mais conceito e desenho do que produto. Não houve papel formal: o grupo orquestrou o projeto junto, e eu participei do desenho do protótipo e de transformar as ideias do grupo em um plano concreto.</p>
+          <figure class="m-fig"><img src="assets/img/jorniva-demo.webp" width="1400" height="690" alt="Tela de abertura da demonstração do Jorniva, ainda com o nome provisório Painel do Paciente." loading="lazy"><figcaption>Abertura da demonstração publicada, com dados fictícios. Ela ainda mostra o nome provisório, Painel do Paciente.</figcaption></figure>
+          <dl class="meta">
+            <div><dt>Papel</dt><dd>Participação ativa no desenho e na condução das ideias do grupo, sem papel formal definido</dd></div>
+            <div><dt>Ferramentas</dt><dd>Demonstração em HTML, CSS e JavaScript, com dados fictícios · programação assistida por IA</dd></div>
+            <div><dt>Competência</dt><dd>Reduzir escopo para tornar o projeto executável, sem perder a chance de crescer depois</dd></div>
+          </dl>
+          <p class="limits"><strong>Limites.</strong> Conceito e demonstração com dados fictícios, fase inicial. Não substitui prontuário. Público e assinatura são hipóteses a validar. Em andamento.</p>
+          <p class="case-links"><a href="casos/jorniva/">Ler o caso completo</a><a href="https://md-augustolinhares.github.io/painel-do-paciente-poc/" target="_blank" rel="noopener noreferrer">Ver a demonstração<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </article>
       </div>
     </section>
 
@@ -208,22 +241,22 @@
         <p class="lead rise">Anotações sobre o que construo fora dos projetos principais. São frentes em andamento, não produtos acabados.</p>
         <div class="notes2">
           <div class="jot rise">
-            <h3>EXC Medicina</h3>
-            <p class="when">Educação · desde 2025</p>
-            <p>Fundei a EXC Medicina, um projeto em estágio inicial de educação médica com inteligência artificial. Cuido de produto e estratégia. Até aqui: conteúdo educacional sobre IA na medicina no Instagram, com mais de 40 publicações; um manual de prompts de IA para estudantes de medicina; um guia de estudos com uso de IA para estudantes de medicina.</p>
-          </div>
-          <div class="jot rise" style="--i:1">
             <h3>Consultoria</h3>
             <p class="when">Eventual</p>
             <p>Eventualmente, ajudo médicos e serviços de saúde a usar tecnologia na rotina, com foco no uso seguro de IA. Valem os mesmos três princípios: validar antes de confiar, declarar os limites e proteger os dados do paciente.</p>
+          </div>
+          <div class="jot rise" style="--i:1">
+            <h3>EXC Medicina</h3>
+            <p class="when">Educação · desde 2025</p>
+            <p>Fundei a EXC Medicina, um projeto em estágio inicial de educação médica com inteligência artificial. Cuido de produto e estratégia. Até aqui: conteúdo educacional sobre IA na medicina no Instagram, com mais de 40 publicações; um manual de prompts de IA para estudantes de medicina; um guia de estudos com uso de IA para estudantes de medicina.</p>
           </div>
         </div>
       </div>
     </section>
 
     <figure class="band">
-      <img src="assets/img/rontgen-1895.webp" width="900" height="1294" alt="Primeira radiografia médica: a mão de Anna Bertha Ludwig, feita por Wilhelm Röntgen em 1895." loading="lazy">
-      <figcaption>A primeira radiografia médica: Wilhelm Röntgen, mão de Anna Bertha Ludwig, 1895. Domínio público, via Wikimedia Commons.</figcaption>
+      <img src="assets/img/blechen-teufelsbruecke.webp" width="1406" height="603" alt="Pintura a óleo: uma ponte de pedra em arco sendo construída sobre um desfiladeiro alpino, com andaime de madeira, um rio correndo embaixo e operários descansando em primeiro plano." loading="lazy">
+      <figcaption>Bau der Teufelsbrücke (c. 1833), Carl Blechen. Neue Pinakothek, Munique. Domínio público, via Wikimedia Commons.<span class="band-desc">Uma ponte sendo construída sobre um desfiladeiro. Retrata o exato momento em que a engenharia vence um abismo natural hostil. Comunica construção de infraestrutura crítica em território complexo: não uma solução mágica pronta, mas engenharia aplicada com rigor.</span></figcaption>
     </figure>
 
     <section class="field" id="antecedentes" aria-labelledby="antecedentes-t">
@@ -235,6 +268,7 @@
             <h3>Trajetória</h3>
             <ul class="timeline">
               <li><span class="when">mar/2026 – hoje</span><span><strong>Médico plantonista</strong>Atendimento clínico em plantões</span></li>
+              <li><span class="when">out – dez/2026</span><span><strong>Facilitador, Formação Médicos Híbridos</strong>Beyond Health · voluntário, selecionado em processo seletivo</span></li>
               <li><span class="when">2025 – hoje</span><span><strong>EXC Medicina</strong>Fundador</span></li>
               <li><span class="when">out/2026 – hoje</span><span><strong>SME Careers</strong>AI Data Trainer · freelance, remoto</span></li>
               <li><span class="when">2023</span><span><strong>III Congresso Médico-Acadêmico de Piracicaba (COMAP)</strong>Diretor de Técnica e Imagem · voluntário</span></li>
@@ -247,17 +281,23 @@
               <li><span class="when">2020 – 2025</span><span><strong>Medicina</strong>Universidade Anhembi Morumbi</span></li>
             </ul>
           </div>
-          <div class="rise" style="--i:1">
-            <h3>Certificações</h3>
-            <ul class="timeline">
-              <li><span class="when">out/2026</span><span><strong>Google Cloud Computing Foundations Certificate</strong>Google Cloud</span></li>
-              <li><span class="when">out/2026</span><span><strong>Foundations of Project Management</strong>Google, via Coursera · curso 1 de 6 do Google Project Management Certificate</span></li>
-              <li><span class="when">set/2026</span><span><strong>Agentic Strategy · Responsible AI for Digital Leaders</strong>Google Cloud Skills Boost</span></li>
-              <li><span class="when">ago/2026</span><span><strong>Generative AI for Healthcare</strong>Google Cloud Skills Boost</span></li>
-            </ul>
-            <p><a href="https://skills.google/public_profiles/be02a21e-4474-4912-972c-6e4bc2250645" target="_blank" rel="noopener noreferrer">Perfil público verificável no Google Skills<span class="sr-only"> (abre em nova aba)</span></a></p>
-          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="field" id="certificacoes" aria-labelledby="certificacoes-t">
+      <div class="wrap">
+        <h2 id="certificacoes-t" class="rise">O que <em>estudou</em>?</h2>
+        <p class="answer soft rise">Certificações</p>
+        <ul class="certs">
+          <li class="rise"><img src="assets/img/badge-ai-healthcare.png" width="165" height="165" alt="Badge Google AI for Healthcare Professionals" loading="lazy"><span class="when">nov/2026</span><strong>Google AI for Healthcare Professionals</strong><span>Especialização, 4 cursos · Google, via Coursera</span><a href="https://coursera.org/verify/specialization/FKN52TZUP1SC" target="_blank" rel="noopener noreferrer">Verificar certificado<span class="sr-only"> (abre em nova aba)</span></a></li>
+          <li class="rise" style="--i:1"><img src="assets/img/badge-cloud-computing-cert.png" width="132" height="132" alt="Badge Google Cloud Computing Certificate" loading="lazy"><span class="when">out/2026</span><strong>Google Cloud Computing Foundations Certificate</strong><span>Google Cloud</span></li>
+          <li class="rise" style="--i:2"><img src="assets/img/badge-google-pm.webp" width="429" height="384" alt="Badge Google Project Management Certificate" loading="lazy"><span class="when">out e nov/2026</span><strong>Google Project Management Certificate</strong><span>Cursos 1 e 2 de 6 concluídos · Google, via Coursera</span></li>
+          <li class="rise"><img src="assets/img/badge-agentic-strategy.png" width="360" height="327" alt="Badge Google Cloud: Agentic Strategy, Discover, Design, and Prototype" loading="lazy"><span class="when">set/2026</span><strong>Agentic Strategy: Discover, Design, and Prototype</strong><span>Google Cloud Skills Boost</span></li>
+          <li class="rise" style="--i:1"><img src="assets/img/badge-responsible-ai.png" width="360" height="327" alt="Badge Google Cloud: Responsible AI for Digital Leaders" loading="lazy"><span class="when">set/2026</span><strong>Responsible AI for Digital Leaders</strong><span>Google Cloud Skills Boost</span></li>
+          <li class="rise" style="--i:2"><img src="assets/img/badge-genai-healthcare.png" width="360" height="327" alt="Badge Google Cloud: Generative AI for Healthcare" loading="lazy"><span class="when">ago/2026</span><strong>Generative AI for Healthcare</strong><span>Google Cloud Skills Boost</span></li>
+        </ul>
+        <p><a href="https://skills.google/public_profiles/be02a21e-4474-4912-972c-6e4bc2250645" target="_blank" rel="noopener noreferrer">Perfil público verificável no Google Skills<span class="sr-only"> (abre em nova aba)</span></a></p>
       </div>
     </section>
 
@@ -300,8 +340,8 @@
   <footer class="close">
     <div class="wrap">
       <p class="name">Augusto Linhares</p>
-      <p>Projetos pessoais independentes. Sem validação clínica. Não substitui avaliação médica.</p>
-      <p class="note">Imagem histórica: Wilhelm Röntgen, mão de Anna Bertha Ludwig, 1895, domínio público, via <a href="https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons<span class="sr-only"> (abre em nova aba)</span></a>. Máscaras: dataset Montgomery + Shenzhen, CC BY 4.0. Sem cookies e sem analytics. Fim da nota.</p>
+      <p>Projetos pessoais e em grupo. Sem validação clínica. Não substitui avaliação médica.</p>
+      <p class="note">Imagem histórica: Carl Blechen, Bau der Teufelsbrücke (c. 1833), domínio público, via <a href="https://commons.wikimedia.org/wiki/File:Carl_Blechen_-_Bau_der_Teufelsbr%C3%BCcke_(1833).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons<span class="sr-only"> (abre em nova aba)</span></a>. Máscaras: dataset Montgomery + Shenzhen, CC BY 4.0. Sem cookies e sem analytics. Fim da nota.</p>
     </div>
   </footer>
 </body>
