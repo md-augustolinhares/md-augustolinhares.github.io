@@ -77,7 +77,7 @@
           <h3>Jornada</h3>
           <p>Minha jornada começou na prática clínica e na minha paixão por tecnologia e inovação. Os problemas reais que observo na rotina médica me levaram a estudar IA e dados em saúde a fundo e a transformá-los em ferramentas, com uso ético e responsável. Meu objetivo de carreira é ser a ponte entre a medicina e a tecnologia.</p>
           <h3>O que faço</h3>
-          <p>Atuo como médico plantonista desde março de 2026. Em paralelo, desenvolvo projetos independentes de IA aplicada à saúde, a partir de dores reais, vistas por quem vive a rotina. Os projetos principais têm código público, e cada um documenta o problema, as decisões e os limites.</p>
+          <p>Atuei como médico plantonista de março a dezembro de 2026. Em paralelo, desenvolvo projetos independentes de IA aplicada à saúde, a partir de dores reais, vistas por quem vive a rotina. Os projetos principais têm código público, e cada um documenta o problema, as decisões e os limites.</p>
           <p>Não sou desenvolvedor. Construo protótipos com programação assistida por IA. A definição do problema, a escolha da métrica, a orquestração da IA e as decisões sensíveis são minhas.</p>
           <p>Eventualmente, também faço consultoria em tecnologia para médicos e serviços de saúde, com foco no uso seguro de IA na rotina médica.</p>
           <h3>O que estudo agora</h3>
@@ -111,11 +111,7 @@
 
     <section class="split" id="casos" aria-labelledby="casos-t">
       <div class="stage">
-        <figure data-stage="app" class="on">
-          <img class="contain" src="assets/img/medgemma-app.webp" width="1200" height="649" alt="Tela do app do MedGemma Lung LoRA com uma radiografia de tórax e a previsão: 29,4% do tórax ocupado pelos pulmões." loading="lazy">
-          <figcaption>App de estudo do MedGemma Lung LoRA. O número é relativo, não é área física.</figcaption>
-        </figure>
-        <figure data-stage="plantao" aria-hidden="true">
+        <figure data-stage="plantao" class="on">
           <img class="contain" src="assets/img/assistente-plantao.webp" width="1300" height="506" alt="Tela do Assistente de Prescrição com um plantão de teste e dois pacientes identificados só pelo leito." loading="lazy">
           <figcaption>Assistente de Prescrição: um plantão de teste, pacientes identificados só pelo leito.</figcaption>
         </figure>
@@ -128,17 +124,77 @@
           <figcaption>Cartão de métricas do CFM Normas, dados de 04/11/2026. Não é um painel do CFM.</figcaption>
         </figure>
         <figure data-stage="conform" aria-hidden="true">
-          <img class="contain" src="assets/img/conform-laudo.webp" width="1200" height="630" alt="Imagem de divulgação do Conform.ai: laudo em semáforo com violação crítica, a norma citada e a frase encontrada na página." loading="lazy">
-          <figcaption>Exemplo de laudo da página pública do Conform.ai. O caso do exemplo é sintético.</figcaption>
+          <img class="contain" src="assets/img/conform-landing.webp" width="1400" height="860" alt="Página pública do Conform.ai: o título A melhor ideia de saúde pode morrer antes de nascer, o botão para testar a demonstração e uma ilustração de laudo em semáforo." loading="lazy">
+          <figcaption>Página pública do Conform.ai. A demonstração aberta usa um caso sintético.</figcaption>
         </figure>
         <figure data-stage="jorniva" aria-hidden="true">
-          <img class="contain" src="assets/img/jorniva-demo.webp" width="1400" height="690" alt="Tela de abertura da demonstração do Jorniva, ainda com o nome provisório Painel do Paciente." loading="lazy">
-          <figcaption>Abertura da demonstração publicada, com dados fictícios. Ela ainda mostra o nome provisório, Painel do Paciente.</figcaption>
+          <img class="contain" src="assets/img/jorniva-logo.webp" width="1400" height="700" alt="Logo do Jorniva: a letra J em traço verde, com uma bolinha na ponta, ao lado do nome JORNIVA." loading="lazy">
+          <figcaption>Logo do Jorniva, definido pelo grupo. A demonstração publicada ainda mostra o nome provisório, Painel do Paciente.</figcaption>
+        </figure>
+        <figure data-stage="app" aria-hidden="true">
+          <img class="contain" src="assets/img/medgemma-app.webp" width="1200" height="649" alt="Tela do app do MedGemma Lung LoRA com uma radiografia de tórax e a previsão: 29,4% do tórax ocupado pelos pulmões." loading="lazy">
+          <figcaption>App de estudo do MedGemma Lung LoRA. O número é relativo, não é área física.</figcaption>
         </figure>
       </div>
       <div class="side">
         <h2 id="casos-t" class="rise">O que já <em>construiu</em>?</h2>
         <p class="answer soft rise">Uma coletânea dos meus principais projetos e o racional por trás de cada decisão e desenho.</p>
+
+        <article class="case rise" data-stage="plantao" aria-labelledby="c2">
+          <h3 id="c2">Assistente de Prescrição Médica</h3>
+          <p class="kind">Produto · ferramenta de apoio individual</p>
+          <p>App web que criei para uma dor do meu próprio trabalho: montar cada prescrição à mão levava cerca de 10 minutos. Troquei escrever por selecionar, com modelos pré-configurados por protocolo. Desenhei, construí, prototipei e testei no meu próprio uso. Pela minha estimativa, o tempo caiu para 3 a 5 minutos por prescrição.</p>
+          <figure class="m-fig"><img src="assets/img/assistente-plantao.webp" width="1300" height="506" alt="Tela do Assistente com um plantão de teste e dois pacientes identificados só pelo leito." loading="lazy"><figcaption>Um plantão de teste, pacientes identificados só pelo leito.</figcaption></figure>
+          <dl class="meta" data-stage="modelos">
+            <div><dt>Papel</dt><dd>Sozinho, do escopo à arquitetura</dd></div>
+            <div><dt>Ferramentas</dt><dd>Next.js (exportação estática), TypeScript, Cloud Firestore, Firebase Authentication, Firebase Hosting · programação assistida por IA</dd></div>
+            <div><dt>Competência</dt><dd>Definir escopo de produto a partir de uma dor vivida na prática clínica</dd></div>
+          </dl>
+          <p class="limits"><strong>Limites.</strong> Ferramenta de apoio individual. Não sugere doses nem condutas: só formata a prescrição que o médico já decidiu.</p>
+          <p class="case-links"><a href="casos/assistente-prescricao/">Ler o caso completo</a><a href="https://github.com/md-augustolinhares/assistente-prescricao" target="_blank" rel="noopener noreferrer">Repositório no GitHub<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </article>
+
+        <article class="case rise" data-stage="cfm" aria-labelledby="c3">
+          <h3 id="c3">CFM Normas</h3>
+          <p class="kind">Infraestrutura de dados · governança de IA em saúde · concluído</p>
+          <p><strong>O propósito é público:</strong> um acervo aberto e confiável das normas do CFM, para médicos, pesquisadores, desenvolvedores, juristas e agentes de IA. Hoje são <strong>3.856 normas em 70 anos (1957 a 2026)</strong>: todas as resoluções, pareceres e recomendações que o portal lista, em Markdown, com o status de vigência de cada uma (3.378 vigentes, 475 revogadas, 3 suspensas). Uma trilha à parte reúne <strong>166 normas sobre IA, proteção de dados e telemedicina</strong>, incluindo a Resolução 2.454/2026 sobre inteligência artificial. Os catálogos funcionam como um índice por tema e tag: um agente de IA localiza a norma e lê direto pela URL, sem banco vetorial. Um fluxo do GitHub Actions atualiza o acervo toda semana.</p>
+          <figure class="m-fig"><img src="assets/img/cfm-painel.webp" width="1400" height="684" alt="Cartão de métricas do projeto CFM Normas." loading="lazy"><figcaption>Cartão de métricas do projeto, dados de 04/11/2026. Não é um painel do CFM.</figcaption></figure>
+          <dl class="meta">
+            <div><dt>Papel</dt><dd>Sozinho, da leitura do portal do CFM à estrutura dos dados e à automação</dd></div>
+            <div><dt>Ferramentas</dt><dd>Markdown com metadados YAML, catálogos em JSON, JSON Schema (Draft-07), GitHub Actions · programação assistida por IA</dd></div>
+            <div><dt>Competência</dt><dd>Desenhar infraestrutura de dados abertos para uso por IA em saúde, com vigência rastreável, governança e limites declarados</dd></div>
+          </dl>
+          <p class="limits"><strong>Limites.</strong> Fonte de consulta, não assessoria jurídica, sem vínculo com o CFM. "Concluído" vale para resoluções, pareceres e recomendações; os despachos jurídicos não entraram. Status de vigência em 04/11/2026.</p>
+          <p class="case-links"><a href="casos/cfm-normas/">Ler o caso completo</a><a href="https://github.com/md-augustolinhares/cfm-normas" target="_blank" rel="noopener noreferrer">Repositório no GitHub<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </article>
+
+        <article class="case rise" data-stage="conform" aria-labelledby="c4">
+          <h3 id="c4">Conform.ai</h3>
+          <p class="kind">Produto em saúde digital · gestão de projeto · hackathon · em andamento</p>
+          <p>Projeto de hackathon (Hack Brasil 2026), em andamento. É uma plataforma que automatiza a revisão regulatória para healthtechs: lê a página do produto e mostra, antes do lançamento, onde as normas do CFM, da ANVISA e da ANS e a LGPD podem barrar, citando a norma e o trecho. A página do projeto tem uma demonstração aberta, com caso sintético. A ideia nasceu do CFM Normas, a base de normas em Markdown que eu já mantinha. Sou Project Manager e Product Owner de um time de três, com dois médicos e um engenheiro de software. Coordeno o projeto com foco em produto e cuido também da governança de dados e da LGPD.</p>
+          <figure class="m-fig"><img src="assets/img/conform-landing.webp" width="1400" height="860" alt="Página pública do Conform.ai: o título A melhor ideia de saúde pode morrer antes de nascer, o botão para testar a demonstração e uma ilustração de laudo em semáforo." loading="lazy"><figcaption>Página pública do Conform.ai. A demonstração aberta usa um caso sintético.</figcaption></figure>
+          <dl class="meta">
+            <div><dt>Papel</dt><dd>Project Manager e Product Owner, em um time de três. Coordenação geral com foco em produto, mais governança de dados e LGPD</dd></div>
+            <div><dt>Ferramentas</dt><dd>Gestão de projeto e de produto: backlog, priorização e histórias de usuário</dd></div>
+            <div><dt>Competência</dt><dd>Traduzir risco regulatório em requisitos de produto e conduzir um time pequeno até a entrega</dd></div>
+          </dl>
+          <p class="limits"><strong>Limites.</strong> Em andamento, sem resultado final. Sem validação clínica. Ferramenta de apoio, não é assessoria jurídica, e sem vínculo com o CFM, a ANVISA ou a ANS.</p>
+          <p class="case-links"><a href="casos/conform-ai/">Ler o caso completo</a><a href="https://conform-ai-health.github.io/" target="_blank" rel="noopener noreferrer">Página do projeto<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </article>
+
+        <article class="case rise" data-stage="jorniva" aria-labelledby="c5">
+          <h3 id="c5">Jorniva</h3>
+          <p class="kind">Produto em saúde · projeto em grupo · formação · em andamento</p>
+          <p>Projeto em grupo da Formação Médicos Híbridos, feito por três médicos. O grupo definiu o nome e a identidade visual e apresentou o pitch. Desenhamos um produto de jornada do paciente: não uma ferramenta simples, mas um serviço e uma experiência que podem ser personalizados para cada necessidade, para o paciente sentir cuidado mesmo fora da clínica. O grupo encontrou uma dor grande e percebeu que abraçar o problema inteiro travaria a execução. Reduzimos o escopo para um painel que não substitui o prontuário, voltado a clínicas pequenas de procedimento ambulatorial. O resultado até agora é uma demonstração navegável com dados fictícios, mais conceito e desenho do que produto. Não houve papel formal: o grupo orquestrou o projeto junto, e eu participei do desenho do protótipo e de transformar as ideias do grupo em um plano concreto.</p>
+          <figure class="m-fig"><img src="assets/img/jorniva-logo.webp" width="1400" height="700" alt="Logo do Jorniva: a letra J em traço verde, com uma bolinha na ponta, ao lado do nome JORNIVA." loading="lazy"><figcaption>Logo do Jorniva, definido pelo grupo. A demonstração publicada ainda mostra o nome provisório, Painel do Paciente.</figcaption></figure>
+          <dl class="meta">
+            <div><dt>Papel</dt><dd>Participação ativa no desenho e na condução das ideias do grupo, sem papel formal definido</dd></div>
+            <div><dt>Ferramentas</dt><dd>Demonstração em HTML, CSS e JavaScript, com dados fictícios · programação assistida por IA</dd></div>
+            <div><dt>Competência</dt><dd>Reduzir escopo para tornar o projeto executável, sem perder a chance de crescer depois</dd></div>
+          </dl>
+          <p class="limits"><strong>Limites.</strong> Conceito e demonstração com dados fictícios, fase inicial. Não substitui prontuário. Público e assinatura são hipóteses a validar. Em andamento.</p>
+          <p class="case-links"><a href="casos/jorniva/">Ler o caso completo</a><a href="https://md-augustolinhares.github.io/painel-do-paciente-poc/" target="_blank" rel="noopener noreferrer">Ver a demonstração<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </article>
 
         <article class="case rise" data-stage="app" aria-labelledby="c1">
           <h3 id="c1">MedGemma Lung LoRA</h3>
@@ -175,62 +231,6 @@
           <p class="limits"><strong>Limites.</strong> Teste qualitativo em imagens externas, sem gabarito. Sem validação clínica.</p>
           <p class="case-links"><a href="casos/medgemma/">Ler o caso completo</a><a href="https://github.com/md-augustolinhares/medgemma-lung-lora" target="_blank" rel="noopener noreferrer">Repositório no GitHub<span class="sr-only"> (abre em nova aba)</span></a></p>
         </article>
-
-        <article class="case rise" data-stage="plantao" aria-labelledby="c2">
-          <h3 id="c2">Assistente de Prescrição Médica</h3>
-          <p class="kind">Produto · ferramenta de apoio individual</p>
-          <p>App web que criei para uma dor do meu próprio trabalho: montar cada prescrição à mão levava cerca de 10 minutos. Troquei escrever por selecionar, com modelos pré-configurados por protocolo. Desenhei, construí, prototipei e testei no meu próprio uso. Pela minha estimativa, o tempo caiu para 3 a 5 minutos por prescrição.</p>
-          <figure class="m-fig"><img src="assets/img/assistente-plantao.webp" width="1300" height="506" alt="Tela do Assistente com um plantão de teste e dois pacientes identificados só pelo leito." loading="lazy"><figcaption>Um plantão de teste, pacientes identificados só pelo leito.</figcaption></figure>
-          <dl class="meta" data-stage="modelos">
-            <div><dt>Papel</dt><dd>Sozinho, do escopo à arquitetura</dd></div>
-            <div><dt>Ferramentas</dt><dd>Next.js (exportação estática), TypeScript, Cloud Firestore, Firebase Authentication, Firebase Hosting · programação assistida por IA</dd></div>
-            <div><dt>Competência</dt><dd>Definir escopo de produto a partir de uma dor vivida na prática clínica</dd></div>
-          </dl>
-          <p class="limits"><strong>Limites.</strong> Ferramenta de apoio individual. Não sugere doses nem condutas: só formata a prescrição que o médico já decidiu.</p>
-          <p class="case-links"><a href="casos/assistente-prescricao/">Ler o caso completo</a><a href="https://github.com/md-augustolinhares/assistente-prescricao" target="_blank" rel="noopener noreferrer">Repositório no GitHub<span class="sr-only"> (abre em nova aba)</span></a></p>
-        </article>
-
-        <article class="case rise" data-stage="cfm" aria-labelledby="c3">
-          <h3 id="c3">CFM Normas</h3>
-          <p class="kind">Infraestrutura de dados · governança de IA em saúde · concluído</p>
-          <p><strong>O propósito é público:</strong> um acervo aberto e confiável das normas do CFM, para médicos, pesquisadores, desenvolvedores, juristas e agentes de IA. Hoje são <strong>3.856 normas em 70 anos (1957 a 2026)</strong>: todas as resoluções, pareceres e recomendações que o portal lista, em Markdown, com o status de vigência de cada uma (3.378 vigentes, 475 revogadas, 3 suspensas). Uma trilha à parte reúne <strong>166 normas sobre IA, proteção de dados e telemedicina</strong>, incluindo a Resolução 2.454/2026 sobre inteligência artificial. Os catálogos funcionam como um índice por tema e tag: um agente de IA localiza a norma e lê direto pela URL, sem banco vetorial. Um fluxo do GitHub Actions atualiza o acervo toda semana.</p>
-          <figure class="m-fig"><img src="assets/img/cfm-painel.webp" width="1400" height="684" alt="Cartão de métricas do projeto CFM Normas." loading="lazy"><figcaption>Cartão de métricas do projeto, dados de 04/11/2026. Não é um painel do CFM.</figcaption></figure>
-          <dl class="meta">
-            <div><dt>Papel</dt><dd>Sozinho, da leitura do portal do CFM à estrutura dos dados e à automação</dd></div>
-            <div><dt>Ferramentas</dt><dd>Markdown com metadados YAML, catálogos em JSON, JSON Schema (Draft-07), GitHub Actions · programação assistida por IA</dd></div>
-            <div><dt>Competência</dt><dd>Desenhar infraestrutura de dados abertos para uso por IA em saúde, com vigência rastreável, governança e limites declarados</dd></div>
-          </dl>
-          <p class="limits"><strong>Limites.</strong> Fonte de consulta, não assessoria jurídica, sem vínculo com o CFM. "Concluído" vale para resoluções, pareceres e recomendações; os despachos jurídicos não entraram. Status de vigência em 04/11/2026.</p>
-          <p class="case-links"><a href="casos/cfm-normas/">Ler o caso completo</a><a href="https://github.com/md-augustolinhares/cfm-normas" target="_blank" rel="noopener noreferrer">Repositório no GitHub<span class="sr-only"> (abre em nova aba)</span></a></p>
-        </article>
-
-        <article class="case rise" data-stage="conform" aria-labelledby="c4">
-          <h3 id="c4">Conform.ai</h3>
-          <p class="kind">Produto em saúde digital · gestão de projeto · hackathon · em andamento</p>
-          <p>Projeto de hackathon, em andamento. É uma plataforma de auditoria regulatória com IA para saúde digital, que cruza o que um produto faz com normas do CFM, da ANVISA e da ANS e com a LGPD. A ideia nasceu do CFM Normas, a base de normas em Markdown que eu já mantinha. Sou Project Manager e Product Owner de um time de quatro, com três médicos e um engenheiro de software. Coordeno o projeto com foco em produto.</p>
-          <figure class="m-fig"><img src="assets/img/conform-laudo.webp" width="1200" height="630" alt="Imagem de divulgação do Conform.ai: laudo em semáforo com violação crítica, a norma citada e a frase encontrada na página." loading="lazy"><figcaption>Exemplo de laudo da página pública do Conform.ai. O caso do exemplo é sintético.</figcaption></figure>
-          <dl class="meta">
-            <div><dt>Papel</dt><dd>Project Manager e Product Owner, em um time de quatro. Coordenação geral com foco em produto</dd></div>
-            <div><dt>Ferramentas</dt><dd>Gestão de projeto e de produto: backlog, priorização e histórias de usuário</dd></div>
-            <div><dt>Competência</dt><dd>Traduzir risco regulatório em requisitos de produto e conduzir um time pequeno até a entrega</dd></div>
-          </dl>
-          <p class="limits"><strong>Limites.</strong> Em andamento, sem resultado final. Sem validação clínica. Ferramenta de apoio, não é assessoria jurídica, e sem vínculo com o CFM, a ANVISA ou a ANS.</p>
-          <p class="case-links"><a href="casos/conform-ai/">Ler o caso completo</a><a href="https://conform-ai-health.github.io/" target="_blank" rel="noopener noreferrer">Página do projeto<span class="sr-only"> (abre em nova aba)</span></a></p>
-        </article>
-
-        <article class="case rise" data-stage="jorniva" aria-labelledby="c5">
-          <h3 id="c5">Jorniva</h3>
-          <p class="kind">Produto em saúde · projeto em grupo · formação · em andamento</p>
-          <p>Projeto em grupo da Formação Médicos Híbridos, feito por três médicos. Desenhamos um produto de jornada do paciente: não uma ferramenta simples, mas um serviço e uma experiência que podem ser personalizados para cada necessidade, para o paciente sentir cuidado mesmo fora da clínica. O grupo encontrou uma dor grande e percebeu que abraçar o problema inteiro travaria a execução. Reduzimos o escopo para um painel que não substitui o prontuário, voltado a clínicas pequenas de procedimento ambulatorial. O resultado até agora é uma demonstração navegável com dados fictícios, mais conceito e desenho do que produto. Não houve papel formal: o grupo orquestrou o projeto junto, e eu participei do desenho do protótipo e de transformar as ideias do grupo em um plano concreto.</p>
-          <figure class="m-fig"><img src="assets/img/jorniva-demo.webp" width="1400" height="690" alt="Tela de abertura da demonstração do Jorniva, ainda com o nome provisório Painel do Paciente." loading="lazy"><figcaption>Abertura da demonstração publicada, com dados fictícios. Ela ainda mostra o nome provisório, Painel do Paciente.</figcaption></figure>
-          <dl class="meta">
-            <div><dt>Papel</dt><dd>Participação ativa no desenho e na condução das ideias do grupo, sem papel formal definido</dd></div>
-            <div><dt>Ferramentas</dt><dd>Demonstração em HTML, CSS e JavaScript, com dados fictícios · programação assistida por IA</dd></div>
-            <div><dt>Competência</dt><dd>Reduzir escopo para tornar o projeto executável, sem perder a chance de crescer depois</dd></div>
-          </dl>
-          <p class="limits"><strong>Limites.</strong> Conceito e demonstração com dados fictícios, fase inicial. Não substitui prontuário. Público e assinatura são hipóteses a validar. Em andamento.</p>
-          <p class="case-links"><a href="casos/jorniva/">Ler o caso completo</a><a href="https://md-augustolinhares.github.io/painel-do-paciente-poc/" target="_blank" rel="noopener noreferrer">Ver a demonstração<span class="sr-only"> (abre em nova aba)</span></a></p>
-        </article>
       </div>
     </section>
 
@@ -246,9 +246,9 @@
             <p>Eventualmente, ajudo médicos e serviços de saúde a usar tecnologia na rotina, com foco no uso seguro de IA. Valem os mesmos três princípios: validar antes de confiar, declarar os limites e proteger os dados do paciente.</p>
           </div>
           <div class="jot rise" style="--i:1">
-            <h3>EXC Medicina</h3>
-            <p class="when">Educação · desde 2025</p>
-            <p>Fundei a EXC Medicina, um projeto em estágio inicial de educação médica com inteligência artificial. Cuido de produto e estratégia. Até aqui: conteúdo educacional sobre IA na medicina no Instagram, com mais de 40 publicações; um manual de prompts de IA para estudantes de medicina; um guia de estudos com uso de IA para estudantes de medicina.</p>
+            <h3>Hackathons e ideathons</h3>
+            <p class="when">Participação frequente</p>
+            <p>Gosto do desafio de desenvolver soluções em um curto período. Por isso participo de hackathons, e não é incomum me encontrar nesses ambientes. Gosto de interagir com pessoas de outras áreas e de fazer brainstorms até chegar a boas ideias. Quando trabalhamos em equipe, chegamos muito mais longe do que sozinhos.</p>
           </div>
         </div>
       </div>
@@ -267,9 +267,9 @@
           <div class="rise">
             <h3>Trajetória</h3>
             <ul class="timeline">
-              <li><span class="when">mar/2026 – hoje</span><span><strong>Médico plantonista</strong>Atendimento clínico em plantões</span></li>
+              <li><span class="when">mar/2026 – dez/2026</span><span><strong>Médico plantonista</strong>Atendimento clínico em plantões</span></li>
               <li><span class="when">out – dez/2026</span><span><strong>Facilitador, Formação Médicos Híbridos</strong>Beyond Health · voluntário, selecionado em processo seletivo</span></li>
-              <li><span class="when">2025 – hoje</span><span><strong>EXC Medicina</strong>Fundador</span></li>
+              <li><span class="when">2025 – nov/2026</span><span><strong>EXC Medicina</strong>Fundador</span></li>
               <li><span class="when">out/2026 – hoje</span><span><strong>SME Careers</strong>AI Data Trainer · freelance, remoto</span></li>
               <li><span class="when">2023</span><span><strong>III Congresso Médico-Acadêmico de Piracicaba (COMAP)</strong>Diretor de Técnica e Imagem · voluntário</span></li>
               <li><span class="when">2022 – 2024</span><span><strong>Ligas acadêmicas</strong>Anestesiologia (LiAA): membro fundador e presidente · Cardiologia (LACARDIO): chapa gestora · Clínica Médica (LACM): membro</span></li>
@@ -291,6 +291,7 @@
         <p class="answer soft rise">Certificações</p>
         <ul class="certs">
           <li class="rise"><img src="assets/img/badge-ai-healthcare.png" width="165" height="165" alt="Badge Google AI for Healthcare Professionals" loading="lazy"><span class="when">nov/2026</span><strong>Google AI for Healthcare Professionals</strong><span>Especialização, 4 cursos · Google, via Coursera</span><a href="https://coursera.org/verify/specialization/FKN52TZUP1SC" target="_blank" rel="noopener noreferrer">Verificar certificado<span class="sr-only"> (abre em nova aba)</span></a></li>
+          <li class="rise" style="--i:1"><div class="nobadge" aria-hidden="true">UFPB</div><span class="when">nov/2026</span><strong>IA na Gestão do SUS: Saúde Digital, Ética e Implementação Estratégica</strong><span>Curso de Aperfeiçoamento, 180 h · Universidade Federal da Paraíba (UFPB)</span></li>
           <li class="rise" style="--i:1"><img src="assets/img/badge-cloud-computing-cert.png" width="132" height="132" alt="Badge Google Cloud Computing Certificate" loading="lazy"><span class="when">out/2026</span><strong>Google Cloud Computing Foundations Certificate</strong><span>Google Cloud</span></li>
           <li class="rise" style="--i:2"><img src="assets/img/badge-google-pm.webp" width="429" height="384" alt="Badge Google Project Management Certificate" loading="lazy"><span class="when">out e nov/2026</span><strong>Google Project Management Certificate</strong><span>Cursos 1 e 2 de 6 concluídos · Google, via Coursera</span></li>
           <li class="rise"><img src="assets/img/badge-agentic-strategy.png" width="360" height="327" alt="Badge Google Cloud: Agentic Strategy, Discover, Design, and Prototype" loading="lazy"><span class="when">set/2026</span><strong>Agentic Strategy: Discover, Design, and Prototype</strong><span>Google Cloud Skills Boost</span></li>
